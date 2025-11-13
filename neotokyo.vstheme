@@ -1,3 +1,24 @@
+<!--
+  NeoTokyo Theme for Visual Studio
+
+  A modern, dark color theme optimized for extended coding sessions.
+
+  Compatibility:
+  - Visual Studio 2019 (tested)
+  - Visual Studio 2022 (compatible - theme format is unchanged)
+
+  Installation:
+  1. Install "Color Theme Editor for Visual Studio" extension
+  2. Go to Tools > Customize Colors > Import Theme
+  3. Select this .vstheme file
+
+  For custom background images:
+  - Install ClaudiaIDE extension
+  - Configure background in Tools > Options > ClaudiaIDE
+
+  Repository: https://github.com/stfn-c/neotokyo
+  License: MIT
+-->
 <Themes>
   <Theme Name="dark claudia" GUID="{191de95c-fd52-4b2e-975c-af6850808196}">
     <Category Name="ACDCOverview" GUID="{c8887ac6-3c60-4209-9d69-8f4c12a60044}">
